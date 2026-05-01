@@ -5,7 +5,7 @@
 
 <!-- BADGES DE CONTACTO -->
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ernesto-prevost)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nestok0706@gmail.com)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nestok9706@gmail.com)
 [![Odoo Certified](https://img.shields.io/badge/Odoo%2018-Certified%20Professional-714B67?style=for-the-badge&logo=odoo&logoColor=white)](https://www.odoo.com)
 [![Location](https://img.shields.io/badge/📍_La%20Habana-available%20remote-28a745?style=for-the-badge)](https://github.com/ernesto-prevost)
 
